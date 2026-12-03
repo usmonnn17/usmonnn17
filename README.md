@@ -51,4 +51,7 @@ I design and build **high-performance backend systems, real-time APIs, and AI-po
 > **Modular backend architecture for restaurant reservations and table ordering.**
 - Designed relational schemas and RESTful endpoints handling table availability, reservations, and order lifecycles.
 - Structured for concurrent booking safety and clean separation of business logic.
-- **Stack:** `Python` · `FastAPI` · `PostgreSQL` · `Docker`  
+- **Stack:** `Python` · `FastAPI` · `PostgreSQL` · `Docker`
+
+
+
